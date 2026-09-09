@@ -12,10 +12,10 @@
 
     ],
     "audio": [
-      "ovos-ocp-nyhedsplugin"
+      "ovos-ocp-news-plugin"
     ],
     "media": [
-      "ovos-ocp-nyhedsplugin"
+      "ovos-ocp-news-plugin"
     ],
     "gui": [
 
